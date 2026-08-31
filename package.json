@@ -1,0 +1,28 @@
+{
+  "name": "neurofive-week4-task1",
+  "version": "1.0.0",
+  "description": "File upload API with type/size validation, local storage with public URLs, and file-resource linking - Week 4 Task 1 for NeuroFive Internship",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task1/issues"
+  },
+  "homepage": "https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task1#readme",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.3.0",
+    "uuid": "^14.0.2"
+  }
+}
